@@ -79,6 +79,11 @@
       if (started && validChoice()?.value === 'allow') window.ym(counter, 'reachGoal', 'trial_download');
     });
   }
+  for (const link of document.querySelectorAll('[data-donate]')) {
+    link.addEventListener('click', () => {
+      if (started && validChoice()?.value === 'allow') window.ym(counter, 'reachGoal', 'donate_click');
+    });
+  }
   addEventListener('storage', event => { if (event.key === key || event.key === null) refresh(); });
   addEventListener('pageshow', refresh);
   addEventListener('hashchange', refresh);
