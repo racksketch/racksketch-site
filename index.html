@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="styles.css">
   <script src="download-config.js" defer></script>
   <script src="script.js" defer></script>
+  <script src="donation-config.js" defer></script>
+  <script src="donation.js" defer></script>
   <script src="analytics.js" defer></script>
 </head>
 <body>
@@ -17,51 +19,71 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="RackSketch — на главную"><img class="brand-app-icon" src="assets/RackSketch.ico" width="40" height="40" alt=""><img src="racksketch-wordmark-05.svg" width="370" height="78" alt="RackSketch"></a>
-      <nav aria-label="Основная навигация"><a href="#workflow">Возможности</a><a href="#demo">Видео</a><a href="#install">Установка</a></nav>
-      <a class="header-link" href="#download">Скачать</a>
+      <nav aria-label="Основная навигация"><a href="#workflow">Возможности</a><a href="#results">Документы</a><a href="#demo">Видео</a></nav>
+      <div class="header-actions">
+        <a class="header-contact" href="mailto:info@racksketch.ru" title="info@racksketch.ru"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Написать нам</span></a>
+        <button type="button" class="header-support" data-donate aria-haspopup="dialog" aria-controls="support" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg><span>Поддержать проект</span></button>
+        <a class="header-link" href="#download">Скачать</a>
+      </div>
     </div>
   </header>
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero release-hero" id="top">
       <div class="warehouse-backdrop" aria-hidden="true"></div>
       <div class="container">
         <div class="hero-intro">
           <div class="hero-heading">
             <p class="eyebrow coral">Бесплатная программа для Windows</p>
-            <h1>Расстановка стеллажей на плане склада<span class="full-stop">.</span></h1>
+            <h1>От плана склада<br class="wide-break"> до спецификации<span class="full-stop">.</span></h1>
+            <p class="hero-description">Расставляйте стеллажи, меняйте проект по замечаниям клиента и выпускайте готовые документы.</p>
+            <p class="hero-audience">Для менеджеров по продажам стеллажей и проектировщиков. Не нужно осваивать сложную САПР для типовой расстановки.</p>
+            <div class="hero-actions"><a class="button" data-download href="https://github.com/racksketch/racksketch-site/releases/download/v0.6.0/RackSketch-Setup-win-x64.exe">Скачать бесплатно <span aria-hidden="true">↓</span></a><a class="hero-secondary" href="#demo">Смотреть видео</a></div>
+            <p class="platform">Версия 0.6.0 · Windows x64 · Без ключа и регистрации</p>
           </div>
-          <div class="hero-copy">
-            <p class="hero-description">От чертежа помещения до спецификации оборудования.</p>
-            <p>Менеджер или проектировщик может расставить ряды, подобрать ширину проходов и обсудить с клиентом план в PDF. Для типовой задачи достаточно инструментов RackSketch.</p>
-            <div class="hero-actions"><a class="button" data-download href="https://github.com/racksketch/racksketch-site/releases/download/v0.6.0/RackSketch-Setup-win-x64.exe">Скачать бесплатно</a><a class="hero-secondary" href="#demo">Смотреть видео</a></div>
-            <p class="platform">RackSketch 0.6.0 <span>·</span> Windows x64 <span>·</span> Без регистрации</p>
-          </div>
+          <figure class="product-figure shot">
+            <div class="figure-label"><span>RackSketch 0.6.0</span><span>Реальный интерфейс</span></div>
+            <a href="media/plan.webp" aria-label="Открыть снимок плана в полном размере"><img src="media/plan.webp" width="1424" height="861" alt="Помещение с рядами стеллажей и размерами проходов в RackSketch" fetchpriority="high"></a>
+            <figcaption>План склада. Нажмите на изображение, чтобы рассмотреть детали.</figcaption>
+          </figure>
         </div>
-        <figure class="product-figure shot">
-          <a href="media/plan.webp" aria-label="Открыть снимок плана в полном размере"><img src="media/plan.webp" alt="Помещение с рядами стеллажей и размерами проходов в окне RackSketch" fetchpriority="high"></a>
-          <figcaption>План склада в RackSketch. Откройте снимок, чтобы рассмотреть размеры.</figcaption>
-        </figure>
+        <div class="hero-benefits" aria-label="Ключевые преимущества">
+          <div><strong>Легко начать</strong><span>Практическое обучение в программе</span></div>
+          <div><strong>Удобно менять</strong><span>Ряды, проходы и шаблоны стеллажей</span></div>
+          <div><strong>Есть готовый результат</strong><span>План, вид спереди, PDF и Excel</span></div>
+        </div>
       </div>
     </section>
-    <section class="story-section views-section" id="workflow">
+    <section class="story-section release-workflow" id="workflow">
       <div class="container">
-        <div class="section-topline"><div><p class="eyebrow coral">Работа над заказом</p><h2>От помещения к комплекту документов</h2></div></div>
-        <div class="task-features">
-          <article><h3>Задайте план</h3><p>Постройте помещение с нуля или начните с чертежа клиента. Обозначьте стены, колонны, двери и ворота, которые влияют на расстановку.</p></article>
-          <article><h3>Расставьте ряды</h3><p>Выберите паллетные или среднегрузовые стеллажи. Скопируйте ряды, задайте чистый проход и проставьте размеры. Сохраните проект RSK, чтобы вернуться к нему после замечаний клиента.</p></article>
-          <article><h3>Проверьте вид спереди</h3><p>Задайте высоту и уровни в шаблоне стеллажа и назначьте его рядам. На фронтальном виде проверьте, как располагаются секции и уровни хранения.</p></article>
-          <article><h3>Подготовьте PDF и Excel</h3><p>Выпустите лист с планом и фронтальным видом. Спецификацию оборудования сохраните в Excel для подготовки предложения. Расчёт несущей способности выполняет специалист.</p></article>
+        <div class="section-topline"><div><p class="eyebrow coral">Работа над заказом</p><h2>Клиент изменил требования?<br>Измените проект, а не рисуйте заново.</h2></div><p>RackSketch работает с рядами, секциями и шаблонами стеллажей. Сохраните проект RSK и возвращайтесь к нему после каждого согласования.</p></div>
+        <div class="workflow-grid">
+          <article><span class="step-index">01</span><h3>Помещение</h3><p>Постройте план с нуля или используйте чертёж клиента. Добавьте колонны, двери, ворота и зоны.</p></article>
+          <article><span class="step-index">02</span><h3>Расстановка</h3><p>Создайте паллетные или среднегрузовые ряды, скопируйте их и задайте чистые проходы.</p></article>
+          <article><span class="step-index">03</span><h3>Редактирование</h3><p>Измените параметры шаблона, высоту рам и уровни хранения. Проверьте ряд на фронтальном виде.</p></article>
+          <article><span class="step-index">04</span><h3>Документы</h3><p>Оформите размеры, выпустите PDF и выгрузите спецификацию оборудования в Excel.</p></article>
         </div>
-        <div class="release-gallery">
-          <figure class="shot"><a href="media/front.webp"><img loading="lazy" src="media/front.webp" alt="Ряд из трёх секций спереди с отметками уровней хранения"></a><figcaption>Фронт ряда из трёх секций</figcaption></figure>
-          <figure class="shot"><a href="media/specification.webp"><img loading="lazy" src="media/specification.webp" alt="Таблица оборудования для демонстрационного проекта"></a><figcaption>Спецификация оборудования</figcaption></figure>
+        <div class="feature-split">
+          <div class="feature-copy"><p class="eyebrow coral">Фронтальный вид</p><h3>Покажите клиенту не только план</h3><p>Настройте уровни хранения и высоту рамы. Посмотрите, как расположены секции и грузы, прежде чем выпускать документы.</p></div>
+          <figure class="shot"><a href="media/front.webp"><img loading="lazy" width="1424" height="781" src="media/front.webp" alt="Фронтальный вид ряда из трёх секций с уровнями хранения"></a><figcaption>Реальный фронтальный вид в RackSketch.</figcaption></figure>
         </div>
+      </div>
+    </section>
+    <section class="story-section release-results" id="results">
+      <div class="container">
+        <div class="section-topline"><div><p class="eyebrow coral">Результат работы</p><h2>Документы, которые можно отправить клиенту.</h2></div><p>Проверьте не только расстановку на экране, но и то, что получает заказчик. Экспортируйте чертежи и ведомость оборудования.</p></div>
+        <div class="result-gallery">
+          <figure class="shot result-document"><a href="examples/drawing.pdf" aria-label="Открыть оригинальный четырёхлистовой PDF"><img loading="lazy" src="media/drawing-plan.webp" alt="Готовый лист A3 с планом склада 30 на 24 метра, размерами и зонами"></a><figcaption><strong>Готовый план в PDF</strong><span>Открыть оригинал: 4 листа A3</span></figcaption></figure>
+          <figure class="shot result-document"><a href="media/specification.webp"><img loading="lazy" width="1024" height="721" src="media/specification.webp" alt="Ведомость оборудования с количеством рам, балок и паллетомест"></a><figcaption><strong>Спецификация оборудования</strong><span>Реальная таблица RackSketch с экспортом в Excel</span></figcaption></figure>
+          <figure class="shot result-document"><a href="media/plan.webp" aria-label="Открыть снимок большого склада"><img loading="lazy" width="1424" height="861" src="media/plan.webp" alt="План большого склада с рядами стеллажей и размерами проходов в RackSketch"></a><figcaption><strong>План большого склада</strong><span>Снимок рабочего окна RackSketch</span></figcaption></figure>
+        </div>
+        <div class="example-band"><div><p class="eyebrow">Демонстрационный проект</p><h3>Склад 30 × 24 м · 720 м²</h3><p>Откройте редактируемый проект и сравните его с готовыми PDF и Excel.</p></div><a class="button button-outline" href="examples/racksketch-warehouse.zip" download>Скачать пример <span aria-hidden="true">↓</span></a></div>
+        <p class="scope-note">RackSketch предназначен для предварительной расстановки. Расчёт несущей способности и проверку безопасности выполняет специалист.</p>
       </div>
     </section>
     <section class="release-demo" id="demo">
-      <div class="container"><div class="section-topline"><div><p class="eyebrow coral">Демонстрация</p><h2>Как оформить небольшой склад</h2></div><p>От создания помещения до плана и спецификации на одном примере.</p></div>
-        <video controls playsinline preload="none" poster="media/plan.webp" aria-label="Демонстрация работы RackSketch"><source src="media/racksketch-demo.mp4" type="video/mp4"></video>
-        <a class="media-file" href="media/racksketch-demo.mp4">Открыть видео отдельным файлом</a>
+      <div class="container demo-layout">
+        <div class="demo-copy"><p class="eyebrow coral">Демонстрация · 1 мин 37 с</p><h2>Посмотрите, как это работает.</h2><p>Реальная программа: создание плана, изменение прохода, настройка уровней и выпуск документов.</p><p>Начать можно с практического обучения прямо в RackSketch — даже без опыта работы с CAD.</p><a class="hero-secondary" href="media/racksketch-demo.mp4">Открыть видео отдельным файлом</a></div>
+        <video controls playsinline preload="none" poster="media/demo-poster.webp" aria-label="Демонстрация работы RackSketch"><source src="media/racksketch-demo.mp4" type="video/mp4"></video>
       </div>
     </section>
     <section class="download-section" id="download" aria-labelledby="download-title">
@@ -76,7 +98,7 @@
       <div class="container download-faq" id="install">
         <h3>Установка и первый запуск</h3>
         <ol class="install-steps"><li>Скачайте файл <strong>RackSketch-Setup-win-x64.exe</strong> и запустите мастер установки.</li><li>Завершите установку и откройте RackSketch через меню «Пуск».</li><li>Для первого проекта выберите обучение по расстановке с нуля или откройте свой чертёж.</li></ol>
-<p data-signature>Установщик без цифровой подписи. При предупреждении Windows сверьте имя файла и его SHA-256 с данными выше.</p>
+<p data-signature>Установщик без цифровой подписи. Windows может показать предупреждение. Скачивайте программу только из доверенного источника и сверяйте SHA-256. Контрольная сумма подтверждает совпадение файла, а не его безопасность.</p>
         <details><summary>Где взять пример проекта?</summary><p><a href="examples/racksketch-warehouse.zip" download>Скачать пример склада 30 × 24 м</a>. Распакуйте архив и откройте warehouse.rsk через меню «Файл». Рядом лежат четыре листа PDF и спецификация Excel, с которыми можно сверить результат.</p></details>
         <details><summary>Какая версия Windows нужна?</summary><p>Проверенная система — Windows 11 x64. Среда выполнения .NET уже входит в установщик.</p></details>
         <details><summary>История обновлений RackSketch</summary>
@@ -89,6 +111,17 @@
     </section>
   </main>
   <footer><div class="container footer-inner"><span>© 2026 RackSketch</span><div class="footer-links"><a href="terms.html">Условия использования</a><a href="privacy.html">Конфиденциальность</a><a href="#analytics-settings" data-analytics-settings>Настройки аналитики</a><a href="mailto:info@racksketch.ru">info@racksketch.ru</a><a href="#top">Наверх</a></div></div></footer>
+  <dialog class="support-dialog" id="support" aria-labelledby="support-title">
+    <button type="button" class="support-close" aria-label="Закрыть окно поддержки" autofocus>×</button>
+    <p class="eyebrow coral">Независимый проект</p>
+    <h2 id="support-title">RackSketch помогает вам в работе?</h2>
+    <p>Если программа оказалась полезной, вы можете добровольно поддержать её автора любой суммой.</p>
+    <div class="support-action">
+      <div id="donation-widget" class="donation-widget"></div>
+      <small>Перевод обрабатывает ЮMoney. Сайт RackSketch не запрашивает платёжные данные. Если кнопка не появилась, проверьте, не блокирует ли браузер внешние виджеты.</small>
+    </div>
+    <p class="support-note">Это не оплата лицензии или услуг. Все функции остаются бесплатными. Поддержка не гарантирует обновлений.</p>
+  </dialog>
   <section id="analytics-settings" class="analytics-panel" aria-labelledby="analytics-title" hidden>
     <h2 id="analytics-title" tabindex="-1">Аналитика посещений</h2>
     <p>Яндекс Метрика и Вебвизор помогут понять, как посетители пользуются сайтом и скачивают программу. При отказе все функции останутся доступны.</p>
