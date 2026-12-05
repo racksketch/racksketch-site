@@ -208,3 +208,8 @@ h1{font-size:clamp(43px,4.45vw,62px);line-height:1.09;letter-spacing:-.045em}
 @media(max-width:1150px){.header-inner{gap:18px}.header-inner nav{gap:13px}.header-actions{gap:12px}.header-support{padding:8px 10px;font-size:12px}}
 @media(max-width:990px){.header-inner nav{display:none}.header-actions{margin-left:auto}}
 @media(max-width:620px){html{scroll-padding-top:125px}.header-inner{height:auto;min-height:0;padding-block:10px;display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start}.header-inner .brand img:not(.brand-app-icon){height:32px}.header-inner .brand img.brand-app-icon{width:30px;height:30px}.header-actions{width:100%;margin:0;gap:10px;justify-content:space-between}.header-contact{padding-block:6px;font-size:12px}.header-support{font-size:12px;padding:8px 10px}.header-actions .header-link{display:none}.support-dialog{padding:24px 20px}.support-dialog h2{font-size:25px}}
+
+/* Payment choices in the existing support dialog. */
+.support-dialog .support-primary{width:100%;max-width:100%;justify-content:center;text-align:center;white-space:normal;box-sizing:border-box}
+.support-dialog .support-alternative{display:block;width:100%;border:1px solid var(--olive);border-radius:5px;background:transparent;color:var(--olive);padding:12px 14px;font:inherit;font-weight:600;font-size:14px;cursor:pointer;text-align:center;margin-top:5px}
+.support-dialog .support-alternative:hover{background:#eef0e5}

@@ -113,12 +113,16 @@
   <footer><div class="container footer-inner"><span>© 2026 RackSketch</span><div class="footer-links"><a href="terms.html">Условия использования</a><a href="privacy.html">Конфиденциальность</a><a href="#analytics-settings" data-analytics-settings>Настройки аналитики</a><a href="mailto:info@racksketch.ru">info@racksketch.ru</a><a href="#top">Наверх</a></div></div></footer>
   <dialog class="support-dialog" id="support" aria-labelledby="support-title">
     <button type="button" class="support-close" aria-label="Закрыть окно поддержки" autofocus>×</button>
-    <p class="eyebrow coral">Независимый проект</p>
+    <p class="eyebrow coral">Добровольная поддержка</p>
     <h2 id="support-title">RackSketch помогает вам в работе?</h2>
     <p>Если программа оказалась полезной, вы можете добровольно поддержать её автора любой суммой.</p>
     <div class="support-action">
-      <div id="donation-widget" class="donation-widget"></div>
-      <small>Перевод обрабатывает ЮMoney. Сайт RackSketch не запрашивает платёжные данные. Если кнопка не появилась, проверьте, не блокирует ли браузер внешние виджеты.</small>
+      <a class="button support-primary" id="cloudtips-link" target="_blank" rel="noopener noreferrer" hidden>Поддержать через CloudTips</a>
+      <small id="cloudtips-description" hidden>СБП, T-Pay или банковская карта. Откроется платёжная страница.</small>
+      <button type="button" class="support-alternative" id="yoomoney-toggle" aria-expanded="false" aria-controls="donation-widget" hidden>Другой способ — ЮMoney</button>
+      <div id="donation-widget" class="donation-widget" hidden></div>
+      <small id="yoomoney-description" hidden>Карта или кошелёк ЮMoney. Если кнопка не появилась, проверьте, не блокирует ли браузер внешние виджеты.</small>
+      <small>Платёжные данные вводятся только на стороне выбранного сервиса.</small>
     </div>
     <p class="support-note">Это не оплата лицензии или услуг. Все функции остаются бесплатными. Поддержка не гарантирует обновлений.</p>
   </dialog>
