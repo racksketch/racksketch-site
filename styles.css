@@ -77,3 +77,34 @@ h1{font-size:clamp(43px,4.45vw,62px);line-height:1.09;letter-spacing:-.045em}
 .footer-links a{color:#e2e9da;text-decoration:none;white-space:nowrap}
 .footer-links a:hover,.footer-links a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){.footer-links{flex-basis:100%;justify-content:space-between;gap:12px}}
+/* Free desktop release. Full-size application screenshots open directly. */
+.shot { margin: 0; min-width: 0; }
+.shot img, .release-demo video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 5px; }
+.shot figcaption, .media-file { display: block; font-size: 0.94rem; line-height: 1.6; padding-block: 0.7rem 1.25rem; color: var(--muted); }
+.shot a { display: block; }
+.release-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.release-demo { padding-block: 64px; background: var(--surface); }
+.release-demo video { aspect-ratio: 16 / 9; background: var(--olive); }
+.install-steps { padding-left: 1.5rem; line-height: 1.65; max-width: 72ch; margin-block: 1.25rem 2rem; }
+.install-steps li { margin-block: 0.35rem; overflow-wrap: anywhere; }
+.download-faq a, .media-file { text-decoration: underline; text-underline-offset: .2em; }
+.legal-content { max-width: 72ch; padding-block: 4rem; }
+.legal-content h1 { font-size: clamp(2rem,5vw,3rem); }
+.legal-content h2 { font-size: 1.35rem; margin-block: 2rem .5rem; }
+.legal-content p { margin-block: 1rem; line-height: 1.65; }
+.release-gallery img { aspect-ratio: 16 / 9; object-fit: contain; background: var(--surface); }
+@media(max-width:760px) {
+  .release-gallery { grid-template-columns: 1fr; gap: 12px; }
+  .release-demo { padding-block: 40px; }
+  .footer-links { flex-wrap: wrap; }
+}
+
+.analytics-panel { position:fixed; z-index:20; right:1rem; bottom:1rem; width:min(32rem,calc(100% - 2rem)); max-height:75vh; overflow:auto; padding:1.1rem 1.25rem; border:1px solid var(--line); border-radius:6px; color:var(--ink); background:var(--paper); box-shadow:0 4px 24px #26372125 }
+.analytics-panel h2 { font-size:1.2rem; line-height:1.3; margin:0 0 .4rem }
+.analytics-panel p { font-size:.92rem; line-height:1.5; margin:.4rem 0 }
+.analytics-panel [data-analytics-status]:empty { display:none }
+.analytics-options { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.8rem }
+.analytics-options button { flex:1 1 10rem; border:1px solid var(--olive); border-radius:4px; background:var(--paper); color:var(--olive); font:inherit; font-size:.9rem; padding:.55rem .65rem }
+.analytics-options button:hover { background:#e9eddf }
+.legal-content a { overflow-wrap:anywhere }
+.footer-links { flex-wrap:wrap }
