@@ -1,0 +1,50 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><link rel="canonical" href="https://racksketch.ru/tools/row.html"><meta name="description" content="Калькулятор длины прямого ряда паллетных стеллажей: чистые проёмы, рамки габарита, два отступа и количество рам и балок."><title>Габарит прямого ряда стеллажей — RackSketch</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf4f1;color:#122e30;font:16px/1.55 system-ui,sans-serif}main{max-width:800px;margin:auto;padding:36px 16px}article{padding:clamp(16px,4vw,36px);background:#fff;border:1px solid #cededa;border-radius:16px}h1{font-size:clamp(29px,5vw,44px);line-height:1.13;margin:.35em 0 .55em}.tag{font-weight:700;color:#14695e}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:block;font-weight:650}input{display:block;width:100%;margin-top:4px;border:1px solid #769492;border-radius:7px;padding:8px;color:#122e30;font:inherit}.wide{grid-column:1/-1}label small{font-weight:400}.result{white-space:pre-line;padding:14px;background:#eaf5ef;border-left:5px solid #237d60;margin:18px 0;font-weight:600}.warn{border-color:#ab3f29;background:#fff2eb}.foot{font-size:.9rem;color:#3b5653}button{margin-top:14px;border:1px solid #23745e;background:#fff;border-radius:6px;padding:8px 13px;font:inherit;color:#145541;cursor:pointer}input:focus-visible,button:focus-visible{outline:3px solid #b85f13;outline-offset:2px}@media(max-width:530px){main{padding-top:16px}.row{grid-template-columns:1fr}}
+</style></head>
+<body><main><nav aria-label="Навигация" style="margin-bottom:18px;display:flex;gap:12px;flex-wrap:wrap"><a href="/">RackSketch</a><span aria-hidden="true">/</span><a href="/tools/">Калькуляторы</a></nav><article><div class="tag">RackSketch · эскизный расчёт</div><h1>Габарит прямого ряда стеллажей</h1>
+<p>Сложите чистые проёмы секций и ширину рам <strong>вдоль ряда</strong>. Калькулятор проверяет, хватает ли отведённой длины с двумя концевыми отступами.</p>
+<div class="row">
+<label class="wide">Чистые проёмы секций по порядку, мм
+<input id="bays" type="text" value="2700 1800 2700" maxlength="2400" spellcheck="false" aria-describedby="baysHelp">
+<small id="baysHelp">От внутренней грани одной рамы до внутренней грани следующей; разделители: пробел, запятая, точка с запятой.</small></label>
+<label>Ширина одной рамы вдоль ряда, мм<input id="frame" type="number" inputmode="numeric" min="1" max="1000000" step="1" value="90"></label>
+<label>Доступная длина места, мм<input id="available" type="number" inputmode="numeric" min="1" max="1000000" step="1" value="8000"></label>
+<label>Минимальный отступ слева, мм<input id="left" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="200"></label>
+<label>Минимальный отступ справа, мм<input id="right" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="240"></label>
+<label class="wide">Одинаковое число балочных ярусов в каждой секции, без пола (необязательно)
+<input id="levels" type="number" inputmode="numeric" min="0" max="100" step="1" value="2"></label>
+</div>
+<button id="example" type="button">Вернуть учебный пример</button>
+<div id="result" class="result" role="status" aria-live="polite"></div><noscript>Для автоматического расчёта включите JavaScript. Вручную: сумма проёмов плюс (количество секций + 1) × ширина рамы плюс оба отступа.</noscript>
+<p class="foot"><strong>Границы:</strong> один непрерывный прямой паллетный ряд, крайние рамы отдельные, соседние секции используют общую промежуточную раму. На каждый заданный балочный ярус — одна пара балок; пол не считается. Чистый проём не является маркировкой или заказной длиной балки. Сверьте номенклатуру с каталогом производителя. Отступы задаются пользователем, а не назначаются инструментом. Расчёт не расставляет ряды, не проверяет нагрузку, оборудование и проходы техники, не выпускает комплект в монтаж. Данные остаются в браузере.</p>
+<section aria-labelledby="read"><h2 id="read">Как посчитать смешанный ряд</h2><p>Учебный пример: для места длиной 8000 мм возьмём три чистых проёма 2700, 1800 и 2700 мм. Соседние секции делят промежуточную раму, поэтому нужно четыре рамы, а не шесть. При ширине каждой рамы вдоль ряда 90 мм габарит составит 7200 + 360 = 7560 мм. С отступами 200 и 240 мм расчёт точно укладывается в 8000 мм, без запаса. При двух балочных ярусах получается 6 пар, или 12 балок.</p><p>Этот расчёт не подбирает балки: вводите фактический чистый проём, а артикул, заказной размер и нагрузку сверяйте с каталогом поставщика. Если есть разрыв ряда или секции не делят раму, считайте каждый непрерывный ряд отдельно.</p><p>Следующий шаг: <a href="/tools/aisle.html">проверить свободный проход</a> или <a href="/">открыть страницу RackSketch для Windows</a>.</p></section></article></main>
+<script id="core">
+function countRow(raw){
+  const [line,frame,available,left,right,levels]=raw;
+  const int=(s,lo,hi=1000000)=>/^\d+$/.test(s)&&Number(s)>=lo&&Number(s)<=hi;
+  const clean=line.trim();
+  if(!/^\d+(?:(?:\s*[,;]\s*|\s+)\d+)*$/.test(clean)) return {error:'Укажите один или несколько положительных целых проёмов, без десятичных или тысячных разделителей.'};
+  const entries=clean.split(/[\s,;]+/);
+  if(entries.length>200||entries.some(v=>!int(v,1)))return {error:'Допускается от 1 до 200 секций; размеры проёмов должны быть положительными и не больше 1 000 000 мм.'};
+  if(!int(frame,1)||!int(available,1)||!int(left,0)||!int(right,0)||(levels!==''&&!int(levels,0,100)))return {error:'Проверьте поля: только целые числа, ширина рамы и длина положительные, отступы неотрицательные; ярусы от 0 до 100.'};
+  const bays=entries.length, frames=bays+1;
+  const sum=entries.reduce((a,b)=>a+Number(b),0), row=sum+frames*Number(frame), required=row+Number(left)+Number(right);
+  const pairs=levels===''?null:bays*Number(levels);
+  return {bays,frames,sum,row,required,delta:Number(available)-required,pairs,beams:pairs===null?null:2*pairs};
+}
+</script>
+<script>
+const id=(s)=>document.getElementById(s), fields=['bays','frame','available','left','right','levels'].map(id), output=id('result'), fmt=n=>n.toLocaleString('ru-RU');
+function render(){
+  const out=fields.some(f=>f.validity.badInput)?{error:'Проверьте формат чисел.'}:countRow(fields.map(f=>f.value));
+  output.classList.toggle('warn',Boolean(out.error)||out.delta<0);
+  if(out.error){output.textContent=out.error;return;}
+  const status=out.delta<0?'Недостаёт '+fmt(-out.delta)+' мм.':out.delta===0?'Точно по бюджету длины, без запаса.':'Остаток после заданных отступов: '+fmt(out.delta)+' мм.';
+  const metal=out.pairs===null?'Балки не посчитаны: число ярусов не задано.':'Пар балок: '+fmt(out.pairs)+' (балок: '+fmt(out.beams)+').';
+  output.textContent=['Секции: '+out.bays+' · рамы: '+out.frames+' · '+metal,'Чистые проёмы суммарно: '+fmt(out.sum)+' мм.','Габарит ряда: '+fmt(out.row)+' мм. С отступами: '+fmt(out.required)+' мм.',status].join('\n');
+}
+fields.forEach(f=>f.addEventListener('input',render));
+id('example').addEventListener('click',()=>{fields.forEach((f,i)=>f.value=['2700 1800 2700','90','8000','200','240','2'][i]);render()});
+render();
+</script></body></html>
