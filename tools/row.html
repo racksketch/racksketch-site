@@ -1,8 +1,66 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><link rel="canonical" href="https://racksketch.ru/tools/row.html"><meta name="description" content="Калькулятор длины прямого ряда паллетных стеллажей: чистые проёмы, рамки габарита, два отступа и количество рам и балок."><title>Габарит прямого ряда стеллажей — RackSketch</title>
-<style>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Калькулятор длины ряда паллетных стеллажей — RackSketch</title>
+  <meta name="description" content="Введите чистые проёмы секций, ширину рамы и два отступа. Проверьте, поместится ли ряд, сколько понадобится рам и балок.">
+  <link rel="canonical" href="https://racksketch.ru/tools/row.html">
+  <meta property="og:title" content="Калькулятор длины ряда паллетных стеллажей — RackSketch">
+  <meta property="og:description" content="Введите чистые проёмы секций, ширину рамы и два отступа. Проверьте, поместится ли ряд, сколько понадобится рам и балок.">
+  <meta property="og:url" content="https://racksketch.ru/tools/row.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://racksketch.ru/media/plan.webp">
+  <style>
 *{box-sizing:border-box}body{margin:0;background:#edf4f1;color:#122e30;font:16px/1.55 system-ui,sans-serif}main{max-width:800px;margin:auto;padding:36px 16px}article{padding:clamp(16px,4vw,36px);background:#fff;border:1px solid #cededa;border-radius:16px}h1{font-size:clamp(29px,5vw,44px);line-height:1.13;margin:.35em 0 .55em}.tag{font-weight:700;color:#14695e}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:block;font-weight:650}input{display:block;width:100%;margin-top:4px;border:1px solid #769492;border-radius:7px;padding:8px;color:#122e30;font:inherit}.wide{grid-column:1/-1}label small{font-weight:400}.result{white-space:pre-line;padding:14px;background:#eaf5ef;border-left:5px solid #237d60;margin:18px 0;font-weight:600}.warn{border-color:#ab3f29;background:#fff2eb}.foot{font-size:.9rem;color:#3b5653}button{margin-top:14px;border:1px solid #23745e;background:#fff;border-radius:6px;padding:8px 13px;font:inherit;color:#145541;cursor:pointer}input:focus-visible,button:focus-visible{outline:3px solid #b85f13;outline-offset:2px}@media(max-width:530px){main{padding-top:16px}.row{grid-template-columns:1fr}}
-</style></head>
-<body><main><nav aria-label="Навигация" style="margin-bottom:18px;display:flex;gap:12px;flex-wrap:wrap"><a href="/">RackSketch</a><span aria-hidden="true">/</span><a href="/tools/">Калькуляторы</a></nav><article><div class="tag">RackSketch · эскизный расчёт</div><h1>Габарит прямого ряда стеллажей</h1>
+
+main{overflow-wrap:anywhere}a{color:#125e53}a:focus-visible{outline:3px solid #b85f13;outline-offset:3px}
+nav{margin-bottom:18px;font-size:.95rem}
+.download{display:inline-block;background:#125e53;color:white;border-radius:7px;padding:12px 18px;font-weight:650;text-decoration:none}
+.download:hover{text-decoration:underline}
+</style><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://racksketch.ru/tools/row.html#page",
+      "url": "https://racksketch.ru/tools/row.html",
+      "name": "Габарит прямого ряда стеллажей",
+      "description": "Введите чистые проёмы секций, ширину рамы и два отступа. Проверьте, поместится ли ряд, сколько понадобится рам и балок.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://racksketch.ru/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://racksketch.ru/tools/row.html#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://racksketch.ru/tools/row.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RackSketch",
+          "item": "https://racksketch.ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Калькуляторы",
+          "item": "https://racksketch.ru/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Габарит прямого ряда стеллажей",
+          "item": "https://racksketch.ru/tools/row.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body><main><nav aria-label="Хлебные крошки"><a href="/">RackSketch</a> <span aria-hidden="true">/</span> <a href="/tools/">Калькуляторы</a> <span aria-hidden="true">/</span> <span aria-current="page">Габарит прямого ряда стеллажей</span></nav><article><div class="tag">RackSketch · эскизный расчёт</div><h1>Габарит прямого ряда стеллажей</h1>
 <p>Сложите чистые проёмы секций и ширину рам <strong>вдоль ряда</strong>. Калькулятор проверяет, хватает ли отведённой длины с двумя концевыми отступами.</p>
 <div class="row">
 <label class="wide">Чистые проёмы секций по порядку, мм
@@ -17,6 +75,7 @@
 </div>
 <button id="example" type="button">Вернуть учебный пример</button>
 <div id="result" class="result" role="status" aria-live="polite"></div><noscript>Для автоматического расчёта включите JavaScript. Вручную: сумма проёмов плюс (количество секций + 1) × ширина рамы плюс оба отступа.</noscript>
+<p><a class="download" href="/#download">Скачать RackSketch для Windows</a></p><p><a href="/examples/warehouse-720/">Пример склада 30 × 24 м с проектом, PDF и Excel</a></p><p><a href="/guides/rack-count/">Как учесть разные ярусы и места на полу</a></p>
 <p class="foot"><strong>Границы:</strong> один непрерывный прямой паллетный ряд, крайние рамы отдельные, соседние секции используют общую промежуточную раму. На каждый заданный балочный ярус — одна пара балок; пол не считается. Чистый проём не является маркировкой или заказной длиной балки. Сверьте номенклатуру с каталогом производителя. Отступы задаются пользователем, а не назначаются инструментом. Расчёт не расставляет ряды, не проверяет нагрузку, оборудование и проходы техники, не выпускает комплект в монтаж. Данные остаются в браузере.</p>
 <section aria-labelledby="read"><h2 id="read">Как посчитать смешанный ряд</h2><p>Учебный пример: для места длиной 8000 мм возьмём три чистых проёма 2700, 1800 и 2700 мм. Соседние секции делят промежуточную раму, поэтому нужно четыре рамы, а не шесть. При ширине каждой рамы вдоль ряда 90 мм габарит составит 7200 + 360 = 7560 мм. С отступами 200 и 240 мм расчёт точно укладывается в 8000 мм, без запаса. При двух балочных ярусах получается 6 пар, или 12 балок.</p><p>Этот расчёт не подбирает балки: вводите фактический чистый проём, а артикул, заказной размер и нагрузку сверяйте с каталогом поставщика. Если есть разрыв ряда или секции не делят раму, считайте каждый непрерывный ряд отдельно.</p><p>Следующий шаг: <a href="/tools/aisle.html">проверить свободный проход</a> или <a href="/">открыть страницу RackSketch для Windows</a>.</p></section></article></main>
 <script id="core">

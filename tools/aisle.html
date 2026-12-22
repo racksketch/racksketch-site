@@ -1,10 +1,68 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<link rel="canonical" href="https://racksketch.ru/tools/aisle.html"><meta name="description" content="Калькулятор свободного прохода между паллетными стеллажами. Различает рабочий коридор и монтажный размер, учитывает выступы в одном сечении."><title>Свободный проход между стеллажами — RackSketch</title>
-<style>
+
+<title>Расчёт свободного прохода между стеллажами — RackSketch</title>
+  <meta name="description" content="Вычтите выступы груза и защиты из расстояния между рамами. Сравните свободный проход с заданным Ast и узнайте запас или дефицит в миллиметрах.">
+  <link rel="canonical" href="https://racksketch.ru/tools/aisle.html">
+  <meta property="og:title" content="Расчёт свободного прохода между стеллажами — RackSketch">
+  <meta property="og:description" content="Вычтите выступы груза и защиты из расстояния между рамами. Сравните свободный проход с заданным Ast и узнайте запас или дефицит в миллиметрах.">
+  <meta property="og:url" content="https://racksketch.ru/tools/aisle.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://racksketch.ru/media/plan.webp">
+  <style>
 *{box-sizing:border-box}body{margin:0;background:#f1f5f5;color:#142d31;font:16px/1.58 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:40px 18px}article{background:white;padding:clamp(17px,4vw,36px);border:1px solid #cee1df;border-radius:16px}h1{font-size:clamp(28px,5.5vw,44px);line-height:1.12;margin:.4em 0}.tag{color:#12685f;font-weight:700;font-size:.85em}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:flex;flex-direction:column;gap:4px;font-weight:650}input{width:100%;font:inherit;padding:9px;border:1px solid #739596;border-radius:6px;color:#142d31}button{margin-top:18px;padding:9px 14px;border:1px solid #006759;border-radius:6px;background:#fff;color:#005b50;font:inherit;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #bf6413;outline-offset:2px}.track{display:flex;height:25px;background:#e3eeed;border-radius:5px;overflow:hidden;margin:20px 0 8px}.track span{background:#aa5622}.track #middle{background:#247b72;flex:1}.result{border-left:4px solid #247b72;padding:9px 13px;background:#ebf6f3;margin:16px 0;white-space:pre-line;font-weight:650}.warn{border-color:#a73228;background:#fff0ef}small{display:block}.foot{font-size:.9em;color:#345457}@media(max-width:540px){main{padding-top:18px}.grid{grid-template-columns:1fr}}
-</style></head>
-<body><main><nav aria-label="Навигация" style="margin-bottom:18px;display:flex;gap:12px;flex-wrap:wrap"><a href="/">RackSketch</a><span aria-hidden="true">/</span><a href="/tools/">Калькуляторы</a></nav><article>
+
+main{overflow-wrap:anywhere}a{color:#125e53}a:focus-visible{outline:3px solid #b85f13;outline-offset:3px}
+nav{margin-bottom:18px;font-size:.95rem}
+.download{display:inline-block;background:#125e53;color:white;border-radius:7px;padding:12px 18px;font-weight:650;text-decoration:none}
+.download:hover{text-decoration:underline}
+</style><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://racksketch.ru/tools/aisle.html#page",
+      "url": "https://racksketch.ru/tools/aisle.html",
+      "name": "Свободный проход между стеллажами",
+      "description": "Вычтите выступы груза и защиты из расстояния между рамами. Сравните свободный проход с заданным Ast и узнайте запас или дефицит в миллиметрах.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://racksketch.ru/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://racksketch.ru/tools/aisle.html#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://racksketch.ru/tools/aisle.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RackSketch",
+          "item": "https://racksketch.ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Калькуляторы",
+          "item": "https://racksketch.ru/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Свободный проход между стеллажами",
+          "item": "https://racksketch.ru/tools/aisle.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body><main><nav aria-label="Хлебные крошки"><a href="/">RackSketch</a> <span aria-hidden="true">/</span> <a href="/tools/">Калькуляторы</a> <span aria-hidden="true">/</span> <span aria-current="page">Свободный проход между стеллажами</span></nav><article>
 <div class="tag">RackSketch · учебный инструмент</div><h1>Свободный проход между стеллажами</h1>
 <p>Проверьте одно поперечное сечение. Введите размеры в миллиметрах от граней рам, обращённых в проход, а не от осей стоек.</p>
 <div class="grid">
@@ -17,6 +75,7 @@
 <div class="track" aria-hidden="true"><span id="leftBar"></span><span id="middle"></span><span id="rightBar"></span></div>
 <small>Бирюзовый — свободный промежуток, коричневый — выступы. Оба выступа должны относиться к одному сечению.</small>
 <div id="result" class="result" role="status" aria-live="polite"></div><noscript>Для расчёта включите JavaScript или вычтите два выступа из монтажного расстояния вручную.</noscript>
+<p><a class="download" href="/#download">Скачать RackSketch для Windows</a></p><p><a href="/examples/warehouse-720/">Пример склада 30 × 24 м с проектом, PDF и Excel</a></p><p><a href="/guides/warehouse-plan/">Как перенести размеры на план склада</a></p>
 <p class="foot">Вводите подтверждённый минимум Ast для конкретной техники и груза. Пустое значение означает, что сравнения с Ast не будет. Калькулятор не оценивает маневрирование, продольный профиль прохода, эвакуацию, прочность или допуск к монтажу. Введённые числа не сохраняются и не отправляются.</p>
 <section aria-labelledby="read"><h2 id="read">Почему на плане 3500 мм, а в проходе 3200 мм?</h2><p>Размер между обращёнными друг к другу гранями рам — монтажный. Если на том же сечении груз выступает на 120 мм слева, а защита стойки — на 180 мм справа, свободное расстояние составляет 3500 − 120 − 180 = 3200 мм. При заданном Ast 3300 мм не хватает 100 мм. Цифры учебные, не норматив.</p><p>Если на одной стороне видны паллета и отбойник, берите ближайшее к проходу препятствие, а не сумму выступов с этой стороны. Выступы на разных участках ряда проверяйте в разных сечениях. На плане укажите оба размера и поверхности, от которых они сняты.</p><p>До согласования запишите модель техники, габарит и ориентацию груза. Уточните Ast для этих условий по документации поставщика техники. Отдельно проверяйте ворота, поперечные проезды и зоны маневрирования.</p><p>Следующий шаг: <a href="/tools/row.html">прикинуть длину ряда</a> или <a href="/">открыть страницу RackSketch для Windows</a>.</p></section></article></main>
 <script id="core">

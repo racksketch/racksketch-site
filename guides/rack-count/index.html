@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расчёт рам, балок и паллетомест в стеллажах — RackSketch</title>
+  <meta name="description" content="Разберите общие рамы, разные уровни и хранение на полу. Сверьте количество оборудования и паллетомест на примере двух разных секций.">
+  <link rel="canonical" href="https://racksketch.ru/guides/rack-count/">
+  <meta property="og:title" content="Расчёт рам, балок и паллетомест в стеллажах — RackSketch">
+  <meta property="og:description" content="Разберите общие рамы, разные уровни и хранение на полу. Сверьте количество оборудования и паллетомест на примере двух разных секций.">
+  <meta property="og:url" content="https://racksketch.ru/guides/rack-count/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://racksketch.ru/media/drawing-plan.webp">
+  <link rel="icon" href="/assets/RackSketch.ico">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://racksketch.ru/guides/rack-count/#page",
+      "url": "https://racksketch.ru/guides/rack-count/",
+      "name": "Как посчитать рамы, балки и паллетоместа",
+      "description": "Разберите общие рамы, разные уровни и хранение на полу. Сверьте количество оборудования и паллетомест на примере двух разных секций.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://racksketch.ru/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://racksketch.ru/guides/rack-count/#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://racksketch.ru/guides/rack-count/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RackSketch",
+          "item": "https://racksketch.ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Как посчитать рамы, балки и паллетоместа",
+          "item": "https://racksketch.ru/guides/rack-count/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<main class="reading container">
+  <nav aria-label="Хлебные крошки"><a href="/">RackSketch</a> <span aria-hidden="true">/</span> <span aria-current="page">Как посчитать рамы, балки и паллетоместа</span></nav>
+  <h1>Как посчитать рамы, балки и паллетоместа</h1>
+  <p class="lead">Разбейте план на непрерывные ряды. Внутри каждого ряда проверьте, какие секции делят раму. Затем пройдите по секциям и запишите уровни и места на полу.</p>
+<h2>Рамы считайте по границам секций</h2>
+<p>Для ряда из N секций с общими промежуточными рамами нужно N + 1 рам. Четырём секциям в линию нужны пять рам. Если между второй и третьей оставить разрыв, получатся два ряда по три рамы.</p>
+<h2>Балки считайте по уровням</h2>
+<p>Если на каждом балочном уровне установлена пара балок, сложите число таких уровней по всем секциям и умножьте на два. Пол не добавляет балок. Габарит и число балок при одинаковом числе уровней можно <a href="/tools/row.html">проверить в калькуляторе ряда</a>.</p>
+<h2>Вместимость смешанного ряда</h2>
+<p>Для каждого уровня укажите фактическое число мест. Прибавьте только предусмотренные проектом места на полу. Учитывайте тип паллеты и ориентацию груза.</p>
+<dl><dt>Секция А</dt><dd>Два уровня по три места и три места на полу. Всего 9 мест и 4 балки.</dd>
+<dt>Секция Б</dt><dd>Три уровня по два места, пол свободен. Всего 6 мест и 6 балок.</dd>
+<dt>Итого</dt><dd>Если секции делят раму, получаем 3 рамы, 10 балок и 15 паллетомест. При запрете хранения на полу останется 12 мест.</dd></dl>
+<p>Сверьте типоразмеры по каталогу производителя. По одному количеству мест нельзя определить допустимую массу груза.</p>
+<p><a href="/examples/warehouse-720/">Посмотреть расчёт 216 мест по проекту, чертежу и ведомости</a></p>
+  <aside>
+    <p>RackSketch помогает с предварительной расстановкой. Расчёт прочности, проверка эвакуации и допуск к монтажу требуют отдельной проверки специалистом.</p>
+    <a class="button" href="/#download">Скачать RackSketch для Windows</a>
+    <p><a href="/tools/">Калькуляторы стеллажей</a> · <a href="mailto:info@racksketch.ru">info@racksketch.ru</a></p>
+  </aside>
+</main>
+</body>
+</html>

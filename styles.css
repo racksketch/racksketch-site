@@ -213,3 +213,49 @@ h1{font-size:clamp(43px,4.45vw,62px);line-height:1.09;letter-spacing:-.045em}
 .support-dialog .support-primary{width:100%;max-width:100%;justify-content:center;text-align:center;white-space:normal;box-sizing:border-box}
 .support-dialog .support-alternative{display:block;width:100%;border:1px solid var(--olive);border-radius:5px;background:transparent;color:var(--olive);padding:12px 14px;font:inherit;font-weight:600;font-size:14px;cursor:pointer;text-align:center;margin-top:5px}
 .support-dialog .support-alternative:hover{background:#eef0e5}
+
+/* Keep the calculator directory reachable when the header wraps. */
+.header-inner nav{gap:16px;white-space:nowrap}
+.release-hero h1{max-width:none;text-wrap:balance;overflow-wrap:break-word}
+.eyebrow.coral{color:#ad4626}
+:root{--muted:#5c6954}
+@media(max-width:1279px){
+  .header-inner{height:auto;flex-wrap:wrap;gap:4px 14px;padding-block:9px}
+  .header-inner nav{display:flex;order:3;width:100%;justify-content:center;flex-wrap:wrap;gap:0 20px}
+  .header-inner nav a{padding-block:4px}
+  .header-actions{margin-left:auto}
+  html{scroll-padding-top:125px}
+}
+@media(max-width:700px){
+  .header-inner nav{order:0;width:auto;margin-left:auto;font-size:13px}
+  .header-inner nav a:not(.tools-link){display:none}
+  .header-actions{width:100%;justify-content:space-between}
+  .header-actions .header-link{display:none}
+}
+@media(max-width:440px){
+  .header-inner nav{white-space:normal;max-width:13ch;text-align:right;line-height:1.2}
+  .header-inner .brand img:not(.brand-app-icon){height:26px}
+  .header-inner .brand img.brand-app-icon{width:26px;height:26px}
+  .header-inner{column-gap:4px}
+}
+
+.about-rack{display:grid;grid-template-columns:1fr 1.6fr;gap:40px;padding-block:44px;border-bottom:1px solid var(--line)}
+.about-rack h2,.reading h2{font-size:clamp(24px,3vw,34px);line-height:1.18;color:var(--olive);letter-spacing:-.025em}
+.about-rack p+p,.reading p+p,.reading li+li{margin-top:.85em}
+.reading{max-width:790px;padding-block:36px 60px;font-size:18px;overflow-wrap:anywhere}
+.reading nav,.reading figcaption,.reading aside{font-size:15px}
+.reading nav{padding-bottom:20px;border-bottom:1px solid var(--line)}
+.reading h1{margin:36px 0 20px;font-size:clamp(33px,5vw,54px);text-wrap:balance}
+.reading .lead{font-size:1.12em}
+.reading h2{margin:1.2em 0 .5em}
+.reading figure{margin-top:28px}
+.reading img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.reading figcaption{color:var(--muted);margin-top:10px}
+.reading dl,.reading aside{background:var(--surface);border-radius:10px;padding:clamp(16px,4vw,32px)}
+.reading dt{color:var(--olive);font-weight:700}
+.reading dd{margin:0}
+.reading dd+dt{margin-top:16px}
+.reading aside{margin-top:36px}
+.reading aside .button{margin:20px 0}
+.reading .button{max-width:100%;white-space:normal;text-align:center}
+@media(max-width:760px){.about-rack{grid-template-columns:1fr;gap:14px;padding-block:30px}.reading{font-size:16px}}
